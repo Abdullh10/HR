@@ -64,7 +64,7 @@ def welcome_info(user) -> dict:
     for i, (wd, label) in enumerate(WORK_DAYS):
         d = sunday + timedelta(days=i)
         state = "today" if d == today else ("past" if d < today else "next")
-        days.append(dict(label=label, date=d, state=state))
+        days.append(dict(label=label, date=d, state=state, day=d.day, month=MONTHS[d.month - 1]))
     weekend = today.weekday() in (4, 5)  # الجمعة والسبت
     return dict(greeting=greeting, first=first, phrase=PHRASES[today.toordinal() % len(PHRASES)],
                 greg=f"{today.day} {MONTHS[today.month - 1]} {today.year}", iso=today.isoformat(),

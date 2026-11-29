@@ -95,7 +95,7 @@
     <p class="w-date"><span>{{ w.greg }}</span><span class="w-hijri" data-hijri="{{ w.iso }}" hidden></span></p>
   </div>
   <ol class="w-week" aria-label="أيام أسبوع العمل{{ ' — عطلة نهاية الأسبوع' if w.weekend }}">
-    {% for d in w.days %}<li class="{{ d.state }}"{% if d.state == 'today' %} aria-current="date"{% endif %}><span>{{ d.label }}</span><i aria-hidden="true"></i></li>{% endfor %}
+    {% for d in w.days %}<li class="{{ d.state }}"{% if d.state == 'today' %} aria-current="date"{% endif %}><span>{{ d.label }}</span><small class="w-d"><b class="num">{{ d.day }}</b> <em>{{ d.month }}</em></small><i aria-hidden="true"></i></li>{% endfor %}
   </ol>
   {% if w.weekend %}<p class="w-off">عطلة نهاية الأسبوع — نتمنى لك راحة طيبة.</p>{% endif %}
 </section>

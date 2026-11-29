@@ -1379,3 +1379,9 @@ table tr[hidden] { display: none !important; }
 .sv-people li:last-child { border-bottom: 0; }
 .sv-people .sv-pb { margin-inline-start: auto; color: var(--muted); font-size: .8rem; }
 .sv-rank td.sv-dcell { vertical-align: top; }
+/* تاريخ كل يوم تحت اسمه في مسار الأسبوع (لا يغيّر موضع النقاط والخط) */
+.w-week li .w-d { margin-top: -.35rem; font-size: .74rem; line-height: 1; color: rgba(255, 255, 255, .62); white-space: nowrap; }
+.w-week li .w-d b { font-weight: 700; }
+.w-week li .w-d em { font-style: normal; }
+.w-week li.today .w-d { color: #cdeeff; }
+@media (max-width: 560px) { .w-week li .w-d em { display: none; } .w-week li .w-d { font-size: .8rem; } }
